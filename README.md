@@ -16,13 +16,7 @@ This implementation strictly follows the given assignment's endpoints and behavi
    ```bash
    npm install
    ```
-2. Copy `.env.example` to `.env` and adjust values:
-   ```bash
-   PORT=4000
-   MONGO_URI=mongodb://localhost:27017/healthcare_db
-   JWT_SECRET=replace_with_long_random_string
-   ```
-3. Start the server:
+2. Start the server:
    ```bash
    npm run dev
    ```
